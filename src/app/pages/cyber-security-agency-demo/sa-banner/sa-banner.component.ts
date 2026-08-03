@@ -4,7 +4,8 @@ import { ViewportScroller } from '@angular/common';
 @Component({
     selector: 'app-sa-banner',
     templateUrl: './sa-banner.component.html',
-    styleUrls: ['./sa-banner.component.scss']
+    styleUrls: ['./sa-banner.component.scss'],
+    standalone: false
 })
 export class SaBannerComponent implements OnInit {
 

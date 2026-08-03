@@ -23,6 +23,7 @@ const easeOutQuad = (x: number): number => x * (2 - x);
 @Directive({
     selector: '[countUp]',
     providers: [Destroy],
+    standalone: false
 })
 export class CountUpDirective implements OnInit {
     private subscription!: Subscription;

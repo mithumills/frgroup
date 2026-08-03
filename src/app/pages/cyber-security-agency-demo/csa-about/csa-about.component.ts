@@ -4,7 +4,8 @@ import { ViewportScroller } from '@angular/common';
 @Component({
     selector: 'app-csa-about',
     templateUrl: './csa-about.component.html',
-    styleUrls: ['./csa-about.component.scss']
+    styleUrls: ['./csa-about.component.scss'],
+    standalone: false
 })
 export class CsaAboutComponent implements OnInit {
 

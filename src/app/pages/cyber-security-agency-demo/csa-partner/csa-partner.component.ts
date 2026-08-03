@@ -4,7 +4,8 @@ import { OwlOptions } from 'ngx-owl-carousel-o';
 @Component({
     selector: 'app-csa-partner',
     templateUrl: './csa-partner.component.html',
-    styleUrls: ['./csa-partner.component.scss']
+    styleUrls: ['./csa-partner.component.scss'],
+    standalone: false
 })
 export class CsaPartnerComponent implements OnInit {
 

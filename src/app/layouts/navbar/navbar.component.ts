@@ -29,7 +29,7 @@ export class NavbarComponent implements OnInit {
 
     // Navbar Sticky
     isSticky: boolean = false;
-    @HostListener('window:scroll', ['$event'])
+    @HostListener('window:scroll')
     checkScroll() {
         const scrollPosition = window.pageYOffset || document.documentElement.scrollTop || document.body.scrollTop || 0;
         if (scrollPosition >= 50) {
